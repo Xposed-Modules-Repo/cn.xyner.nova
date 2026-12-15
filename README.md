@@ -8,17 +8,17 @@
 
 需要 Android 9 或更高版本，以及支持 Xposed API 93 或更高版本的框架。
 
-1. 从发行页下载并安装 `Xyner-Nova-1.0.28.apk`。已安装同签名版本的用户可以覆盖更新。
+1. 从发行页下载并安装 `Xyner-Nova-1.0.29.apk`。已安装同签名版本的用户可以覆盖更新。
 2. 在 LSPosed 中启用 Xyner Nova，仅勾选需要使用的应用。
 3. 打开 Nova，登录账号并按提示完成授权。彻底关闭已勾选的应用，再重新打开。
 4. 进入相应应用的 Nova 设置，选择需要的功能。可用功能取决于应用版本和账号权益。
 
-## 正式版 1.0.28
+## 正式版 1.0.29
 
-模块包名为 `cn.xyner.nova`，版本码为 `79`。[更新说明和校验文件](https://github.com/Xposed-Modules-Repo/cn.xyner.nova/releases/tag/79-1.0.28)与[原发布页](https://github.com/ALittle-Cool/Xyner-Nova-Public/releases/tag/v1.0.28)对应同一份 APK。
+模块包名为 `cn.xyner.nova`，版本码为 `80`。[更新说明和校验文件](https://github.com/Xposed-Modules-Repo/cn.xyner.nova/releases/tag/80-1.0.29)与[原发布页](https://github.com/ALittle-Cool/Xyner-Nova-Public/releases/tag/v1.0.29)对应同一份 APK。
 
 APK SHA-256
 
 ```text
-0f0c2b76f4b170d95d00ae91052e960988bb64d9d50b5e3f4d4e45fbf4699c15
+825b73c611ff2123799267cb82f9a534bfd43f2ae266a24bf28b5f258ec1b03e
 ```
