@@ -48,17 +48,69 @@ Xyner Nova 是一个 LSPosed 模块，支持 **21 款 Android 应用**。你可�
 
 需要 Android 9 及以上系统，以及兼容传统 Xposed 接口的框架（Xposed API 93 及以上）。
 
-1. 从发行页下载并安装 `Xyner-Nova-1.0.29.apk`。已安装同签名版本的用户可以覆盖更新。
+1. 从发行页下载并安装 `Xyner-Nova-1.0.30.apk`。已安装同签名版本的用户可以覆盖更新。
 2. 在 LSPosed 中启用 Xyner Nova，进入「作用域」，只勾选想增强的 App。例如，只用微信功能就只勾选微信。
 3. 打开 Nova，登录账号并按提示完成授权。
 4. 彻底关闭勾选的 App，重新打开后进入该 App 的 Nova 设置，开启需要的功能。
 
-## 正式版 1.0.29
+## 正式版 1.0.30
 
-模块包名为 `cn.xyner.nova`，版本码为 `80`。[更新说明和校验文件](https://github.com/Xposed-Modules-Repo/cn.xyner.nova/releases/tag/80-1.0.29)与[原发布页](https://github.com/ALittle-Cool/Xyner-Nova-Public/releases/tag/v1.0.29)对应同一份 APK。
+模块包名为 `cn.xyner.nova`，版本码为 `81`。[更新说明和校验文件](https://github.com/Xposed-Modules-Repo/cn.xyner.nova/releases/tag/81-1.0.30)与[原发布页](https://github.com/ALittle-Cool/Xyner-Nova-Public/releases/tag/v1.0.30)对应同一份 APK。
+
+## 本次更新
+
+- [适配] 适配抖音 41.6.0，更新清爽界面、密友分享和热启动广告处理。
+- [适配] 适配抖音极速版 41.6.0，更新图集转视频保存。
+- [适配] 适配番茄免费小说 7.4.9.32。
+- [适配] 适配番茄畅听 6.8.6.32。
+- [适配] 适配百度贴吧 23.0.1.0。
+- [适配] 适配红果免费短剧 7.4.9.32。
+- [适配] 适配快手 14.11.20.51705。
+- [适配] 适配快手极速版 14.11.20.12170。
+- [适配] 适配小红书 9.59.0。
+- [适配] 适配皮皮虾 6.7.0。
+- [适配] 适配西瓜视频 10.9.0。
+- [适配] 适配皮皮搞笑 2.99.413。
+- [适配] 适配最右 7.5.10。
+- [适配] 适配七猫免费小说 8.13.5。
+- [适配] 适配 Soul 6.46.0，更新语音动态发布。
+- [适配] 适配陌陌 9.23.8，更新去开屏广告。
+- [新增] 新增 HTML 系统公告，每次正常打开 Nova 时展示，授权入口跳过。
+- [修复] 修复部分应用适配进度显示 0/0 的问题。
+- [修复] 修复抖音及极速版图集图片格式错误、保存失败却提示成功，以及下载提示显示资源编号的问题。
+- [修复] 修复抖音退出密友聊天后未自动隐藏的问题。
+- [修复] 修复微信密友冷启动隐藏状态失效、误恢复手动隐藏的聊天，以及显示命令遗漏密码验证的问题。
+- [修复] 修复微信下载重定向的文件名与扩展名，同名文件自动编号保存。
+- [优化] 优化微信自动查看原图时的连续翻页响应。
+
+## English
+
+- [Compatibility] Updated Douyin 41.6.0 support for the clean interface, close-friend sharing, and warm-start ad handling.
+- [Compatibility] Updated Douyin Lite 41.6.0 support for saving photo collections as videos.
+- [Compatibility] Updated support for Fanqie Novel 7.4.9.32.
+- [Compatibility] Updated support for Fanqie Changting 6.8.6.32.
+- [Compatibility] Updated support for Baidu Tieba 23.0.1.0.
+- [Compatibility] Updated support for Hongguo Short Drama 7.4.9.32.
+- [Compatibility] Updated support for Kuaishou 14.11.20.51705.
+- [Compatibility] Updated support for Kuaishou Lite 14.11.20.12170.
+- [Compatibility] Updated support for Xiaohongshu 9.59.0.
+- [Compatibility] Updated support for Pipixia 6.7.0.
+- [Compatibility] Updated support for Xigua Video 10.9.0.
+- [Compatibility] Updated support for Pipigaoxiao 2.99.413.
+- [Compatibility] Updated support for Zuiyou 7.5.10.
+- [Compatibility] Updated support for Qimao Novel 8.13.5.
+- [Compatibility] Updated voice-post publishing support for Soul 6.46.0.
+- [Compatibility] Updated splash-ad removal support for MOMO 9.23.8.
+- [Added] Added HTML announcements when Nova opens normally; authorization entry points skip them.
+- [Fixed] Fixed adaptation progress showing 0/0 in some apps.
+- [Fixed] Fixed incorrect gallery image formats, false save-success messages, and resource numbers appearing in download messages in Douyin and Douyin Lite.
+- [Fixed] Fixed close-friend chats remaining visible after exiting in Douyin.
+- [Fixed] Fixed WeChat close-friend visibility after a cold start, unintended restoration of manually hidden chats, and missing password verification for the reveal command.
+- [Fixed] Fixed filenames and extensions for redirected WeChat downloads; duplicate filenames now receive numbered suffixes.
+- [Improved] Improved consecutive image-swiping responsiveness when automatically viewing original images in WeChat.
 
 APK SHA-256
 
 ```text
-825b73c611ff2123799267cb82f9a534bfd43f2ae266a24bf28b5f258ec1b03e
+69621d33dd106f2364494c1f6220ee1f9e8721968a386908679d7a3cba52d9e4
 ```
