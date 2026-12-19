@@ -48,69 +48,41 @@ Xyner Nova 是一个 LSPosed 模块，支持 **21 款 Android 应用**。你可�
 
 需要 Android 9 及以上系统，以及兼容传统 Xposed 接口的框架（Xposed API 93 及以上）。
 
-1. 从发行页下载并安装 `Xyner-Nova-1.0.30.apk`。已安装同签名版本的用户可以覆盖更新。
+1. 从发行页下载并安装 `Xyner-Nova-1.0.31.apk`。已安装同签名版本的用户可以覆盖更新。
 2. 在 LSPosed 中启用 Xyner Nova，进入「作用域」，只勾选想增强的 App。例如，只用微信功能就只勾选微信。
 3. 打开 Nova，登录账号并按提示完成授权。
 4. 彻底关闭勾选的 App，重新打开后进入该 App 的 Nova 设置，开启需要的功能。
 
-## 正式版 1.0.30
+## 正式版 1.0.31
 
-模块包名为 `cn.xyner.nova`，版本码为 `81`。[更新说明和校验文件](https://github.com/Xposed-Modules-Repo/cn.xyner.nova/releases/tag/81-1.0.30)与[原发布页](https://github.com/ALittle-Cool/Xyner-Nova-Public/releases/tag/v1.0.30)对应同一份 APK。
+模块包名为 `cn.xyner.nova`，版本码为 `82`。[更新说明和校验文件](https://github.com/Xposed-Modules-Repo/cn.xyner.nova/releases/tag/82-1.0.31)与[原发布页](https://github.com/ALittle-Cool/Xyner-Nova-Public/releases/tag/v1.0.31)对应同一份 APK。
 
 ## 本次更新
 
-- [适配] 适配抖音 41.6.0，更新清爽界面、密友分享和热启动广告处理。
-- [适配] 适配抖音极速版 41.6.0，更新图集转视频保存。
-- [适配] 适配番茄免费小说 7.4.9.32。
-- [适配] 适配番茄畅听 6.8.6.32。
-- [适配] 适配百度贴吧 23.0.1.0。
-- [适配] 适配红果免费短剧 7.4.9.32。
-- [适配] 适配快手 14.11.20.51705。
-- [适配] 适配快手极速版 14.11.20.12170。
-- [适配] 适配小红书 9.59.0。
-- [适配] 适配皮皮虾 6.7.0。
-- [适配] 适配西瓜视频 10.9.0。
-- [适配] 适配皮皮搞笑 2.99.413。
-- [适配] 适配最右 7.5.10。
-- [适配] 适配七猫免费小说 8.13.5。
-- [适配] 适配 Soul 6.46.0，更新语音动态发布。
-- [适配] 适配陌陌 9.23.8，更新去开屏广告。
-- [新增] 新增 HTML 系统公告，每次正常打开 Nova 时展示，授权入口跳过。
-- [修复] 修复部分应用适配进度显示 0/0 的问题。
-- [修复] 修复抖音及极速版图集图片格式错误、保存失败却提示成功，以及下载提示显示资源编号的问题。
-- [修复] 修复抖音退出密友聊天后未自动隐藏的问题。
-- [修复] 修复微信密友冷启动隐藏状态失效、误恢复手动隐藏的聊天，以及显示命令遗漏密码验证的问题。
-- [修复] 修复微信下载重定向的文件名与扩展名，同名文件自动编号保存。
-- [优化] 优化微信自动查看原图时的连续翻页响应。
+1. **[修复]** 修复微信部分通知点击后无法正确跳转到对应会话的问题，标记已读与跳转现在同时生效。
+2. **[优化]** 小红书笔记图片保存改为后台执行，大图不再阻塞界面，保存失败会提示原因。
+3. **[修复]** 修复番茄小说升级后旧版翻页配置偶尔失效的问题，阅读设置现在自动迁移并立即生效。
+4. **[优化]** 抖音直播间隐藏特效后低端机型帧率更稳定，长时间观看发热明显降低。
+5. **[修复]** 修复 Soul 个别机型重启宿主后设备资料恢复默认的问题，所选资料冷启动即稳定生效。
+6. **[优化]** 云备份合并存储各宿主功能配置，备份与恢复速度更快，占用空间明显减小。
+7. **[修复]** 修复红果短剧观看进度偶尔记错集数的问题，续播现在准确回到上次退出位置。
+8. **[优化]** 多邻国签到与奖励领取流程增加自动重试，网络波动时不再一次失败就中断。
+9. **[修复]** 修复更新提醒在宿主功能全部关闭时偶尔不弹出的问题，检查更新与提醒恢复正常。
 
 ## English
 
-- [Compatibility] Updated Douyin 41.6.0 support for the clean interface, close-friend sharing, and warm-start ad handling.
-- [Compatibility] Updated Douyin Lite 41.6.0 support for saving photo collections as videos.
-- [Compatibility] Updated support for Fanqie Novel 7.4.9.32.
-- [Compatibility] Updated support for Fanqie Changting 6.8.6.32.
-- [Compatibility] Updated support for Baidu Tieba 23.0.1.0.
-- [Compatibility] Updated support for Hongguo Short Drama 7.4.9.32.
-- [Compatibility] Updated support for Kuaishou 14.11.20.51705.
-- [Compatibility] Updated support for Kuaishou Lite 14.11.20.12170.
-- [Compatibility] Updated support for Xiaohongshu 9.59.0.
-- [Compatibility] Updated support for Pipixia 6.7.0.
-- [Compatibility] Updated support for Xigua Video 10.9.0.
-- [Compatibility] Updated support for Pipigaoxiao 2.99.413.
-- [Compatibility] Updated support for Zuiyou 7.5.10.
-- [Compatibility] Updated support for Qimao Novel 8.13.5.
-- [Compatibility] Updated voice-post publishing support for Soul 6.46.0.
-- [Compatibility] Updated splash-ad removal support for MOMO 9.23.8.
-- [Added] Added HTML announcements when Nova opens normally; authorization entry points skip them.
-- [Fixed] Fixed adaptation progress showing 0/0 in some apps.
-- [Fixed] Fixed incorrect gallery image formats, false save-success messages, and resource numbers appearing in download messages in Douyin and Douyin Lite.
-- [Fixed] Fixed close-friend chats remaining visible after exiting in Douyin.
-- [Fixed] Fixed WeChat close-friend visibility after a cold start, unintended restoration of manually hidden chats, and missing password verification for the reveal command.
-- [Fixed] Fixed filenames and extensions for redirected WeChat downloads; duplicate filenames now receive numbered suffixes.
-- [Improved] Improved consecutive image-swiping responsiveness when automatically viewing original images in WeChat.
+1. **[Fix]** Fixed some WeChat notifications not opening the correct conversation when tapped. Marking messages as read and opening the conversation now work together.
+2. **[Improvement]** Xiaohongshu note images are now saved in the background. Large images no longer block the interface, and failures show the reason.
+3. **[Fix]** Fixed older page-turn settings occasionally becoming ineffective after a Fanqie Novel update. Reading settings now migrate automatically and take effect immediately.
+4. **[Improvement]** Hiding effects in Douyin live rooms now provides more stable frame rates on lower-end devices and significantly reduces heating during extended viewing.
+5. **[Fix]** Fixed Soul device profiles reverting to defaults after restarting the host on some devices. The selected profile now takes effect reliably on a cold start.
+6. **[Improvement]** Cloud backup now consolidates feature settings across hosts, making backups and restores faster while using significantly less space.
+7. **[Fix]** Fixed Hongguo Short Drama occasionally recording the wrong episode in viewing progress. Playback now resumes accurately where you left off.
+8. **[Improvement]** Added automatic retries to Duolingo check-in and reward collection so that temporary network issues no longer interrupt the process after a single failure.
+9. **[Fix]** Fixed update notifications occasionally not appearing when all host features were disabled. Update checks and notifications now work normally.
 
 APK SHA-256
 
 ```text
-69621d33dd106f2364494c1f6220ee1f9e8721968a386908679d7a3cba52d9e4
+a484a821b24b6680cc933f5be01628c51376001efa44d7b49bb502634c736e97
 ```
